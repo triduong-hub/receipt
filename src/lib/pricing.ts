@@ -25,14 +25,13 @@ export interface SingleBill {
   total: number;
 }
 
-// Bảng giá điện sinh hoạt tiêu chuẩn
+// Bảng giá điện sinh hoạt 5 bậc
 export const ELECTRIC_TIERS_BASE: TierItem[] = [
-  { label: 'Bậc 1', from: 1, to: 50, price: 1984 },
-  { label: 'Bậc 2', from: 51, to: 100, price: 2050 },
-  { label: 'Bậc 3', from: 101, to: 200, price: 2380 },
-  { label: 'Bậc 4', from: 201, to: 300, price: 2998 },
-  { label: 'Bậc 5', from: 301, to: 400, price: 3350 },
-  { label: 'Bậc 6', from: 401, to: Infinity, price: 3460 },
+  { label: 'Bậc 1', from: 1, to: 100, price: 1901 },
+  { label: 'Bậc 2', from: 101, to: 200, price: 2289 },
+  { label: 'Bậc 3', from: 201, to: 400, price: 2894 },
+  { label: 'Bậc 4', from: 401, to: 700, price: 3456 },
+  { label: 'Bậc 5', from: 701, to: Infinity, price: 3844 },
 ];
 
 // Bảng giá nước

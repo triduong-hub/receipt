@@ -6,7 +6,6 @@ import {
   Printer,
   RotateCcw,
   Calculator,
-  Users,
   User,
   PlusCircle,
   Trash2,
@@ -171,7 +170,7 @@ export default function App() {
                   }`}
                 >
                   {hasSubElectric ? <Trash2 className="w-3.5 h-3.5" /> : <PlusCircle className="w-3.5 h-3.5" />}
-                  {hasSubElectric ? 'Tắt chia Bill 2' : 'Chia 2 Bill (25-25-50...)'}
+                  {hasSubElectric ? 'Tắt chia Bill 2' : 'Chia 2 Bill (50-50-100...)'}
                 </button>
               </div>
 
@@ -295,7 +294,7 @@ export default function App() {
             {/* Bảng giá điện tham khảo */}
             <div className="p-6 bg-slate-50 border-t border-slate-100">
               <p className="text-xs font-semibold text-slate-500 uppercase tracking-wide mb-2">
-                Bậc giá điện ({hasSubElectric ? 'Hạn mức chia 25-25-50...' : 'Định mức chuẩn'})
+                Bậc giá điện ({hasSubElectric ? 'Hạn mức chia 50-50-100-150...' : 'Định mức 5 bậc'})
               </p>
               <div className="grid grid-cols-3 gap-1.5 text-xs">
                 {ELECTRIC_TIERS_BASE.map((t) => {
@@ -561,7 +560,7 @@ function SingleBillCard({ type, bill, title, vatRate, onPrint, isPrintTarget }: 
 
           {isElectric && bill.quota === 0.5 && (
             <span className="text-xs font-semibold text-amber-700 bg-amber-50 px-2.5 py-1 rounded-md border border-amber-200">
-              Hạn mức chia 50% (25-25-50-50-50...)
+              Hạn mức chia 50% (50-50-100-150...)
             </span>
           )}
         </div>
